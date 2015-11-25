@@ -1,1 +1,5 @@
-Welcome to the rpi-bin wiki!
+## Welcome to the rpi-bin wiki!
+
+- [x] etcd
+- [x] etcdctl
+- [x] hugo
