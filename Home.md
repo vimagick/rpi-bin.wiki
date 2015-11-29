@@ -1,5 +1,6 @@
 ## Welcome to the rpi-bin wiki!
 
+- [x] compose
 - [x] etcd
 - [x] etcdctl
 - [x] hugo
