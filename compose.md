@@ -1,4 +1,6 @@
 ```bash
+(($(id -u) != 0)) || exit 1
+
 export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python2
 . /usr/bin/virtualenvwrapper.sh
 mktmpenv
