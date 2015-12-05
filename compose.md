@@ -4,7 +4,7 @@ export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python2
 mktmpenv
 cdsitepackages
  
-pip install docker-compose==1.5.1 pyinstaller==3.0
+pip install docker-compose==1.5.2 pyinstaller==3.0
 pip install -d . --no-use-wheel --no-deps pyinstaller==3.0
 tar xzf PyInstaller-*.tar.gz
 cd PyInstaller-*/bootloader
@@ -23,5 +23,5 @@ cp docker-compose/dist/docker-compose /usr/local/bin/
 chmod +x /usr/local/bin/docker-compose
 ln -sf /usr/local/bin/{docker-compose,fig}
 fig --version
-deactivate
+#deactivate
 ```
