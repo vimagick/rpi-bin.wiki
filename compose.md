@@ -1,4 +1,9 @@
 ```bash
+#!/bin/bash
+#
+# Build docker-compose binary for ARM
+#
+
 (($(id -u) != 0)) || exit 1
 
 export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python2
