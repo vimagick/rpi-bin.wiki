@@ -1,9 +1,11 @@
 ```
 git clone https://github.com/coreos/flannel.git
-cd flannel
+wget https://github.com/coreos/flannel/archive/v0.5.5.tar.gz
+tar xzf v0.5.5.tar.gz
+cd flannel-0.5.5
 vi build
-# -GLDFLAGS="-X $(linker_dashX github.com/coreos/flannel/version.Version ${VERSION})"
-# +GLDFLAGS="-X $(linker_dashX github.com/coreos/flannel/version.Version ${VERSION}) -s -extldflags -static"
+# -go build -o ${GOBIN}/flanneld ${REPO_PATH}
+# +go build -ldflags "-s -extldflags -static" -o ${GOBIN}/flanneld ${REPO_PATH}
 ./build
 file ./bin/flanneld
 ```
