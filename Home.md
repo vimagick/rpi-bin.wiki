@@ -4,6 +4,7 @@
 - [x] confd
 - [x] etcd
 - [x] etcdctl
+- [x] flannel
 - [x] hugo
 - [x] lantern
 - [x] swarm
