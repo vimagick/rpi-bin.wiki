@@ -5,7 +5,7 @@
 # Build docker-compose binary for ARM
 #
 
-(($(id -u) != 0)) || exit 1
+(($(id -u) == 0)) && echo 'cannot run as root' && exit 1
 
 export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python2
 . /usr/bin/virtualenvwrapper.sh
