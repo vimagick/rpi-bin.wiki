@@ -1,5 +1,13 @@
 ```bash
 #!/bin/bash
+
+curl https://bootstrap.pypa.io/get-pip.py | python
+pip install virtualenvwrapper
+apt install -y build-essential
+```
+
+```bash
+#!/bin/bash
 #
 # Build docker-compose binary for ARM
 #
