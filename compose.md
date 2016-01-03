@@ -39,8 +39,8 @@ fig --version
 
 curl https://bootstrap.pypa.io/get-pip.py | python
 pip install virtualenvwrapper
-apt install -y build-essential
+apt install -y build-essential python-dev
 chmod 777 /usr/local/bin/
 su -l pi
-bash -x build-compose.sh
+bash -x /tmp/build-docker-compose.sh
 ```
