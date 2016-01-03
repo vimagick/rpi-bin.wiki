@@ -4,7 +4,7 @@
 curl https://bootstrap.pypa.io/get-pip.py | python
 pip install virtualenvwrapper
 apt install -y build-essential
-chmod a+x /usr/local/bin/
+chmod 777 /usr/local/bin/
 ```
 
 ```bash
