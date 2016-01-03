@@ -1,11 +1,3 @@
-```bash
-#!/bin/bash
-
-curl https://bootstrap.pypa.io/get-pip.py | python
-pip install virtualenvwrapper
-apt install -y build-essential
-chmod 777 /usr/local/bin/
-```
 
 ```bash
 #!/bin/bash
@@ -40,4 +32,15 @@ chmod +x /usr/local/bin/docker-compose
 ln -sf /usr/local/bin/{docker-compose,fig}
 fig --version
 #deactivate
+```
+
+```bash
+#!/bin/bash
+
+curl https://bootstrap.pypa.io/get-pip.py | python
+pip install virtualenvwrapper
+apt install -y build-essential
+chmod 777 /usr/local/bin/
+su -l pi
+bash -x build-compose.sh
 ```
