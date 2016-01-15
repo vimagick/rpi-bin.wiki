@@ -1,7 +1,6 @@
 ```
-wget https://github.com/docker/docker/archive/v1.9.1.tar.gz
-tar xzf v1.9.1.tar.gz
-cd docker-1.9.1
+git clone --depth 1 --branch v1.9.1 --single-branch https://github.com/docker/docker.git
+cd docker
 
 wget https://github.com/umiddelb/armhf/raw/master/Dockerfile.armv7
 sed 's/ENV GOARM 7/ENV GOARM 6/' Dockerfile.armv7 > Dockerfile.armv6
