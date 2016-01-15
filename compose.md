@@ -138,3 +138,6 @@ file: postrm
 cd /usr/bin/
 rm fig
 ```
+
+- https://www.debian.org/doc/debian-policy/ch-controlfields.html
+- http://www.tldp.org/HOWTO/html_single/Debian-Binary-Package-Building-HOWTO/
