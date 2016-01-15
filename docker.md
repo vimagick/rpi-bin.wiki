@@ -19,3 +19,5 @@ rm -rf bundles
 ln -sf /usr/local/bin/docker-1.9.1-armv7h /usr/local/bin/docker
 docker version
 ```
+
+> To build binary quickly, these [lines](https://github.com/umiddelb/armhf/blob/master/Dockerfile.armv7#L196-L220) can be deleted. :smile:
