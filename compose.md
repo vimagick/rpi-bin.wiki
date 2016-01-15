@@ -83,3 +83,58 @@ chmod 777 /usr/local/bin/
 su -l pi
 bash -x /tmp/build-docker-compose.sh
 ```
+
+## Package
+
+```bash
+$ tree -F docker-compose/
+docker-compose/
+├── DEBIAN/
+│   ├── control
+│   ├── postinst*
+│   └── postrm*
+└── usr/
+    └── bin/
+        └── docker-compose*
+
+$ dpkg -b docker-compose docker-compose_1.5.2-1_armhf.deb
+dpkg-deb: building package 'docker-compose' in 'docker-compose_1.5.2-1_armhf.deb'.
+
+$ dpkg -i docker-compose_1.5.2-1_armhf.deb
+
+$ fig --version
+```
+
+file: control
+
+```yaml
+Package: docker-compose
+Version: 1.5.2-1
+Maintainer: noreply@datageek.info
+Depends: python2.7
+Homepage: https://github.com/docker/compose
+Architecture: armhf
+Priority: optional
+Section: utils
+Description: Define and run multi-container applications with Docker
+```
+
+> :question: `Depends: python2.7` is not required.
+
+file: postinst
+
+```bash
+#!/bin/bash
+
+cd /usr/bin/
+ln -s docker-compose fig
+```
+
+file: postrm
+
+```bash
+#!/bin/bash
+
+cd /usr/bin/
+rm fig
+```
