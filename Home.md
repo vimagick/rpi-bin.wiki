@@ -2,6 +2,7 @@
 
 - [x] compose
 - [x] confd
+- [x] docker
 - [x] etcd
 - [x] etcdctl
 - [x] flannel
