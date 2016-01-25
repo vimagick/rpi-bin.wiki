@@ -9,3 +9,4 @@
 - [x] hugo
 - [x] lantern
 - [x] swarm
+- [x] webhook
