@@ -1,0 +1,4 @@
+```bash
+go get -d github.com/adnanh/webhook
+CGO_ENABLED=0 GOOS=linux GOARCH=arm GOARM=6 go build -installsuffix cgo -ldflags '-s -extld ld -extldflags -static' -a -x -o webhook github.com/adnanh/webhook
+```
