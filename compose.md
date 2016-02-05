@@ -1,3 +1,7 @@
+```
+pacman -S --needed base-devel
+pip install virtualenvwrapper
+```
 
 ## AlarmPi
 
@@ -14,7 +18,7 @@ export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python2
 mktmpenv
 cdsitepackages
  
-pip install docker-compose==1.5.2 pyinstaller==3.0
+pip install docker-compose==1.6.0 pyinstaller==3.0
 pip install -d . --no-use-wheel --no-deps pyinstaller==3.0
 tar xzf PyInstaller-*.tar.gz
 cd PyInstaller-*/bootloader
