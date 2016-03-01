@@ -19,7 +19,7 @@ export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python2
 mktmpenv
 cdsitepackages
  
-pip install docker-compose==1.6.0 pyinstaller==3.0
+pip install docker-compose==1.6.2 pyinstaller==3.0
 pip install -d . --no-use-wheel --no-deps pyinstaller==3.0
 tar xzf PyInstaller-*.tar.gz
 cd PyInstaller-*/bootloader
@@ -56,7 +56,7 @@ export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python2
 mktmpenv
 cdsitepackages
  
-pip install docker-compose==1.5.2 pyinstaller==3.0
+pip install docker-compose==1.6.2 pyinstaller==3.0
 pip install -d . --no-use-wheel --no-deps pyinstaller==3.0
 tar xzf PyInstaller-*.tar.gz
 cd PyInstaller-*/bootloader
@@ -102,10 +102,10 @@ docker-compose/
     └── bin/
         └── docker-compose*
 
-$ dpkg -b docker-compose docker-compose_1.5.2-1_armhf.deb
+$ dpkg -b docker-compose docker-compose_1.6.2-1_armhf.deb
 dpkg-deb: building package 'docker-compose' in 'docker-compose_1.5.2-1_armhf.deb'.
 
-$ dpkg -i docker-compose_1.5.2-1_armhf.deb
+$ dpkg -i docker-compose_1.6.2-1_armhf.deb
 
 $ fig --version
 ```
@@ -114,7 +114,7 @@ file: control
 
 ```yaml
 Package: docker-compose
-Version: 1.5.2-1
+Version: 1.6.2-1
 Maintainer: noreply@datageek.info
 Depends: python2.7
 Homepage: https://github.com/docker/compose
