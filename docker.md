@@ -1,3 +1,5 @@
+:smile: Get the latest docker binary [here](https://master.dockerproject.org/).
+
 ```
 git clone --depth 1 --branch v1.9.1 --single-branch https://github.com/docker/docker.git
 cd docker
