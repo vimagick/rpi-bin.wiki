@@ -1,5 +1,6 @@
 ```
-pacman -S --needed base-devel
+pacman -S --needed --noconfirm base-devel python2
+curl https://bootstrap.pypa.io/get-pip.py | python2
 pip install virtualenvwrapper
 ```
 
