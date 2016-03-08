@@ -1,5 +1,11 @@
+## Preparation
+
 ```
+# AlarmPi
 pacman -S --needed --noconfirm base-devel python2
+# Raspbian
+apt-get install -y python2.7-dev
+
 curl https://bootstrap.pypa.io/get-pip.py | python2
 pip install virtualenvwrapper
 chmod 777 /usr/local/bin
