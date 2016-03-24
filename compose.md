@@ -110,7 +110,7 @@ docker-compose/
         └── docker-compose*
 
 $ dpkg -b docker-compose docker-compose_1.6.2-1_armhf.deb
-dpkg-deb: building package 'docker-compose' in 'docker-compose_1.5.2-1_armhf.deb'.
+dpkg-deb: building package 'docker-compose' in 'docker-compose_1.6.2-1_armhf.deb'.
 
 $ dpkg -i docker-compose_1.6.2-1_armhf.deb
 
