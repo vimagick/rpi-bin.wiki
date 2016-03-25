@@ -1,6 +1,10 @@
 ## Building
 
 ```
+wget https://storage.googleapis.com/golang/go1.6.linux-amd64.tar.gz
+tar xzf go1.6.linux-amd64.tar.gz -C /usr/local/
+ln -s /usr/local/go/bin/go* /usr/local/bin/
+
 git clone https://github.com/getlantern/lantern.git
 cd lantern
 
