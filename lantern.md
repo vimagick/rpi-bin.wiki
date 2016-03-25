@@ -28,7 +28,7 @@ lantern
     └── bin/
         └── lantern*
 
-$ dpkg -b lantern lantern-2.1.1-1_armhf.deb
+$ dpkg -b lantern lantern_2.1.1-1_armhf.deb
 ```
 
 File: control
