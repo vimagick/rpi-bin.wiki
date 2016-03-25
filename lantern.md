@@ -1,4 +1,6 @@
 ```
 git clone https://github.com/getlantern/lantern.git
-VERSION=2.0.10 HEADLESS=1 make binaries linux-arm
+cd lantern
+VERSION=2.1.1 HEADLESS=1 make docker-linux-arm
+file lantern_linux_arm
 ```
