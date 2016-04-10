@@ -113,7 +113,7 @@ Type=simple
 NonBlocking=true
 ExecStart=/usr/sbin/dnscrypt-proxy \
           -a 0.0.0.0:53 \
-	  -R cisco
+          -R cisco
 
 [Install]
 WantedBy=multi-user.target
