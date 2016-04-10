@@ -2,6 +2,7 @@
 
 - [x] compose
 - [x] confd
+- [ ] dnscrypt
 - [x] docker
 - [x] etcd
 - [x] etcdctl
