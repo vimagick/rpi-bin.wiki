@@ -29,8 +29,9 @@ $ tree -F ~/dnscrypt-proxy/
 ~/dnscrypt-proxy/
 ├── DEBIAN/
 │   ├── control
-│   ├── postinst*
-│   └── postrm*
+│   ├── postinst*
+│   ├── postrm*
+│   └── prerm*
 ├── lib/
 │   └── systemd/
 │       └── system/
@@ -81,6 +82,15 @@ systemctl start dnscrypt-proxy
 systemctl enable dnscrypt-proxy
 ```
 
+File: prerm
+
+```
+#!/bin/bash
+
+systemctl disable dnscrypt-proxy
+systemctl stop dnscrypt-proxy
+```
+
 File: postrm
 
 ```
@@ -95,7 +105,6 @@ File: dnscrypt-proxy.service
 [Unit]
 Description=DNSCrypt client proxy
 Documentation=man:dnscrypt-proxy(8)
-Requires=dnscrypt-proxy.socket
 After=network.target
 Before=nss-lookup.target
 
@@ -107,6 +116,5 @@ ExecStart=/usr/sbin/dnscrypt-proxy \
 	  -R cisco
 
 [Install]
-Also=dnscrypt-proxy.socket
 WantedBy=multi-user.target
 ```
