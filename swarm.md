@@ -1,3 +1,5 @@
+## Build Swarm Binary (On MacOSX)
+
 ```
 mkdir -p ~/go/src/github.com/docker/swarm/
 cd ~/go/src/github.com/docker/swarm/
@@ -6,9 +8,22 @@ GOPATH=~/go/src/github.com/docker/swarm/Godeps/_workspace:~/go CGO_ENABLED=0 GOO
 !!:gs/6/7/
 ```
 
-----
+## Build Swarm Image (On RaspberryPi)
 
 ```
+wget https://github.com/docker/swarm/archive/v1.1.3.zip
+unzip v1.1.3.zip
+cd swarm-1.1.3
+cp /path/to/swarm-1.1.3-armv6h swarm
+docker build -t easypi/swarm-arm .
+docker push easypi/swarm-arm
+```
+
+## Setup Swarm Master (On MacOSX)
+
+```
+$ brew install docker-machine docker-swarm
+
 $ docker-swarm create
 cddc4d08cc5f9bb9d00b29d76ea26955
 
@@ -72,4 +87,18 @@ $ docker ps
 CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS               NAMES
 a502ff5618a6        easypi/swarm-arm    "/swarm join --advert"   2 minutes ago       Up 2 minutes                            swarm-agent
 7a7a7335c8a0        easypi/swarm-arm    "/swarm manage --tlsv"   2 minutes ago       Up 2 minutes                            swarm-agent-master
+```
+
+## Setup Swarm Node (On MacOSX)
+
+```
+docker-machine create \
+  -d generic \
+  --generic-ip-address 192.168.1.XXX \
+  --generic-ssh-user root \
+  --generic-ssh-key ~/.ssh/id_rsa \
+  --swarm \
+  --swarm-discovery token://cddc4d08cc5f9bb9d00b29d76ea26955 \
+  --swarm-image easypi/swarm-arm \
+  pi-node-00
 ```
