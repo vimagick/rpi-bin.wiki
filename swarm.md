@@ -8,7 +8,7 @@ GOPATH=~/go/src/github.com/docker/swarm/Godeps/_workspace:~/go CGO_ENABLED=0 GOO
 !!:gs/6/7/
 ```
 
-## Build Swarm Image (On RaspberryPi)
+## Build Swarm Image (On Linux)
 
 ```
 wget https://github.com/docker/swarm/archive/v1.1.3.zip
@@ -18,6 +18,15 @@ wget -O swarm https://github.com/vimagick/rpi-bin/raw/master/bin/swarm-1.1.3-arm
 docker build -t easypi/swarm-arm .
 docker login
 docker push easypi/swarm-arm
+```
+
+## Prepare Environment (On RaspberryPi)
+
+```
+$ su -l
+$ cp -r ~alarm/.ssh ~
+$ pacman -Syw --noconfirm --needed sudo curl docker
+$ logout
 ```
 
 ## Setup Swarm Master (On MacOSX)
