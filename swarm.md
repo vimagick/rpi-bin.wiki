@@ -14,8 +14,9 @@ GOPATH=~/go/src/github.com/docker/swarm/Godeps/_workspace:~/go CGO_ENABLED=0 GOO
 wget https://github.com/docker/swarm/archive/v1.1.3.zip
 unzip v1.1.3.zip
 cd swarm-1.1.3
-cp /path/to/swarm-1.1.3-armv6h swarm
+wget -O swarm https://github.com/vimagick/rpi-bin/raw/master/bin/swarm-1.1.3-armv6h
 docker build -t easypi/swarm-arm .
+docker login
 docker push easypi/swarm-arm
 ```
 
