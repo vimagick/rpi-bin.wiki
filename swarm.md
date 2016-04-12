@@ -93,9 +93,9 @@ a502ff5618a6        easypi/swarm-arm    "/swarm join --advert"   2 minutes ago  
 ## Setup Swarm Node (On MacOSX)
 
 ```
-docker-machine create \
+$ docker-machine create \
   -d generic \
-  --generic-ip-address 192.168.1.XXX \
+  --generic-ip-address 192.168.1.155 \
   --generic-ssh-user root \
   --generic-ssh-key ~/.ssh/id_rsa \
   --swarm \
@@ -103,4 +103,15 @@ docker-machine create \
   --swarm-image easypi/swarm-arm \
   --engine-label disk=8G \
   pi-node-00
+
+$ docker-machine ls
+NAME        ACTIVE   DRIVER       STATE     URL                        SWARM                DOCKER    ERRORS
+default     -        virtualbox   Stopped                                                   Unknown
+pi-master   -        generic      Running   tcp://192.168.1.154:2376   pi-master (master)   v1.10.3
+pi-node-00  -        generic      Running   tcp://192.168.1.155:2376   pi-node-00           v1.10.3
+
+
+~ $ docker-swarm list token://cddc4d08cc5f9bb9d00b29d76ea26955
+192.168.1.154:2376
+192.168.1.155:2376
 ```
