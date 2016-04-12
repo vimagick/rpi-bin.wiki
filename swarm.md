@@ -133,3 +133,7 @@ $ docker run --rm -it -e constraint:disk==8G easypi/alpine-arm sh
 >>> echo 'hello world from pi-node-00'
 >>> exit
 ```
+
+## References
+
+- <https://docs.docker.com/swarm/scheduler/filter/>
