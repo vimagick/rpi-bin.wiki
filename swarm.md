@@ -100,5 +100,6 @@ docker-machine create \
   --swarm \
   --swarm-discovery token://cddc4d08cc5f9bb9d00b29d76ea26955 \
   --swarm-image easypi/swarm-arm \
+  --engine-label disk=8G \
   pi-node-00
 ```
