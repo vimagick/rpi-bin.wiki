@@ -25,8 +25,9 @@ docker push easypi/swarm-arm
 ```
 $ su -l
 $ cp -r ~alarm/.ssh ~
-$ pacman -Syw --noconfirm --needed sudo curl docker
-$ logout
+$ pacman -Syu --noconfirm
+$ pacman -Sw --noconfirm --needed sudo curl docker
+$ reboot
 ```
 
 ## Setup Swarm Master (On MacOSX)
