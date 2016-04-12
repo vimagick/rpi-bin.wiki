@@ -108,7 +108,7 @@ $ docker-machine ls
 NAME        ACTIVE   DRIVER       STATE     URL                        SWARM                DOCKER    ERRORS
 default     -        virtualbox   Stopped                                                   Unknown
 pi-master   -        generic      Running   tcp://192.168.1.154:2376   pi-master (master)   v1.10.3
-pi-node-00  -        generic      Running   tcp://192.168.1.155:2376   pi-master            v1.10.3
+pi-node-00  -        generic      Running   tcp://192.168.1.228:2376   pi-master            v1.10.3
 
 
 ~ $ docker-swarm list token://cddc4d08cc5f9bb9d00b29d76ea26955
