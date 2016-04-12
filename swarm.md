@@ -120,8 +120,16 @@ default     -        virtualbox   Stopped                                       
 pi-master   -        generic      Running   tcp://192.168.1.154:2376   pi-master (master)   v1.10.3
 pi-node-00  -        generic      Running   tcp://192.168.1.228:2376   pi-master            v1.10.3
 
-
 ~ $ docker-swarm list token://cddc4d08cc5f9bb9d00b29d76ea26955
 192.168.1.154:2376
 192.168.1.228:2376
+```
+
+## Schedule Docker Container
+
+```
+$ eval $(docker-machine env --swarm pi-master)
+$ docker run --rm -it -e constraint:disk==8G easypi/alpine-arm sh
+>>> echo 'hello world from pi-node-00'
+>>> exit
 ```
