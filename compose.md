@@ -27,7 +27,7 @@ mktmpenv
 cdsitepackages
  
 pip install docker-compose==1.7.0 pyinstaller==3.0
-pip install -d . --no-use-wheel --no-deps pyinstaller==3.0
+pip download --no-binary :all: --no-deps pyinstaller==3.0
 tar xzf PyInstaller-*.tar.gz
 cd PyInstaller-*/bootloader
 sed -i '/-m32/s/^/#/' wscript
@@ -64,7 +64,7 @@ mktmpenv
 cdsitepackages
  
 pip install docker-compose==1.7.0 pyinstaller==3.0
-pip install -d . --no-use-wheel --no-deps pyinstaller==3.0
+pip download --no-binary :all: --no-deps pyinstaller==3.0
 tar xzf PyInstaller-*.tar.gz
 cd PyInstaller-*/bootloader
 sed -i '/-m32/s/^/#/' wscript
