@@ -1,4 +1,4 @@
-:warning: [btsync][1] is not an open source software!
+> :warning: [btsync][1] is not an open source software!
 
 ```bash
 wget https://download-cdn.getsync.com/stable/linux-arm/BitTorrent-Sync_arm.tar.gz
