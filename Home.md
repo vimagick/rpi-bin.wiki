@@ -10,5 +10,6 @@
 - [x] flannel
 - [x] hugo
 - [x] lantern
+- [x] proxychains
 - [x] swarm
 - [x] webhook
