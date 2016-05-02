@@ -58,6 +58,8 @@ After=network.target
 
 [Service]
 ExecStart=/usr/bin/lantern -addr=0.0.0.0:8787
+StandardOutput=null
+StandardError=null
 Restart=always
 
 [Install]
