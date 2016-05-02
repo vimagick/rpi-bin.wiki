@@ -8,10 +8,13 @@ tar xjf proxychains-ng-4.11.tar.bz2
 cd proxychains-ng-4.11
 ./configure --prefix=/usr
 make install DESTDIR=~/proxychains-ng
-
 cp src/proxychains.conf ~/proxychains-ng/etc/
 
 dpkg -b ~/proxychains-ng proxychains-ng_4.11-1_armhf.deb
+sudo dpkg -i proxychains-ng_4.11-1_armhf.deb
+
+sudo vim /etc/proxychains.conf
+proxychains4 curl https://www.youtube.com/
 ```
 
 ```
