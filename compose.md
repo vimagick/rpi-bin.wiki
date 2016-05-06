@@ -99,6 +99,11 @@ bash -x /tmp/build-docker-compose.sh
 ## Package
 
 ```bash
+$ mkdir -p docker-compose/{DEBIAN,usr/bin}/
+$ touch docker-compose/DEBIAN/{control,postinst,postrm}
+$ chmod +x docker-compose/DEBIAN/{postinst,postrm}
+$ cp /usr/local/bin/docker-compose docker-compose/usr/bin/
+
 $ tree -F docker-compose/
 docker-compose/
 ├── DEBIAN/
