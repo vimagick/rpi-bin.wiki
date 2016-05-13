@@ -20,6 +20,8 @@ mv lantern_linux_arm lantern-2.2.1-armv6h
 ## Packaging
 
 ```
+$ mkdir -p lantern/{DEBIAN,lib/systemd/system,usr/bin}/
+
 $ tree -F lantern
 lantern
 ├── DEBIAN/
