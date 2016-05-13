@@ -42,7 +42,7 @@ File: control
 ```
 Package: lantern
 Version: 2.2.1-1
-Maintainer: noreply@datageek.info
+Maintainer: noreply@easypi.info
 Homepage: https://getlantern.org
 Architecture: armhf
 Priority: optional
