@@ -8,13 +8,13 @@ ln -s /usr/local/go/bin/go* /usr/local/bin/
 git clone https://github.com/getlantern/lantern.git
 cd lantern
 
-VERSION=2.2.1 HEADLESS=1 make docker-linux-arm
-mv lantern_linux_arm lantern-2.2.1-armv7h
+VERSION=2.2.4 HEADLESS=1 make docker-linux-arm
+mv lantern_linux_arm lantern-2.2.4-armv7h
 
 sed -i 's/GOARM=7/GOARM=6/' Makefile
 
-VERSION=2.2.1 HEADLESS=1 make docker-linux-arm
-mv lantern_linux_arm lantern-2.2.1-armv6h
+VERSION=2.2.4 HEADLESS=1 make docker-linux-arm
+mv lantern_linux_arm lantern-2.2.4-armv6h
 ```
 
 ## Packaging
@@ -34,14 +34,14 @@ lantern
     └── bin/
         └── lantern*
 
-$ dpkg -b lantern lantern_2.2.1-1_armhf.deb
+$ dpkg -b lantern lantern_2.2.4-1_armhf.deb
 ```
 
 File: control
 
 ```
 Package: lantern
-Version: 2.2.1-1
+Version: 2.2.4-1
 Maintainer: noreply@easypi.info
 Homepage: https://getlantern.org
 Architecture: armhf
