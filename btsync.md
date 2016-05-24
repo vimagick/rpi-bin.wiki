@@ -1,4 +1,4 @@
-> :warning: [btsync][1] is not an open source software!
+> :warning: [btsync][1] is not an open source software! Binary debian package can be downloaded from [here][2].
 
 ```bash
 wget https://download-cdn.getsync.com/stable/linux-arm/BitTorrent-Sync_arm.tar.gz
@@ -48,3 +48,4 @@ File: /etc/btsync/config.json
 ```
 
 [1]: https://www.getsync.com/
+[2]: https://download-cdn.getsync.com/2.3.7/PiWD/bittorrent-sync-pi-server_2.3.7_armhf.deb
