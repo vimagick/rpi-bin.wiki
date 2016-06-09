@@ -12,5 +12,6 @@
 - [x] hugo
 - [x] lantern
 - [x] proxychains
+- [x] shadowsocks
 - [x] swarm
 - [x] webhook
