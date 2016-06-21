@@ -21,7 +21,7 @@ Version: 1.2.0-1
 Maintainer: noreply@easypi.info
 Homepage: http://my-netdata.io
 Architecture: armhf
-Priority: optional
-Section: net
+Priority: extra
+Section: utils
 Description: Real-time performance monitoring, done right!
 ```
