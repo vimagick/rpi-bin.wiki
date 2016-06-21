@@ -1,3 +1,5 @@
+<https://www.archlinux.org/packages/community/x86_64/netdata/>
+
 ```
 $ sudo apt-get install zlib1g-dev uuid-dev libmnl-dev gcc make git autoconf autogen automake pkg-config
 
