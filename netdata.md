@@ -45,6 +45,7 @@ netdata
     ├── lib/
     └── log/
 
+$ sudo chown -R root:root netdata
 $ dpkg -b netdata netdata_1.2.0-1_armhf.deb
 ```
 
