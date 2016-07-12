@@ -43,14 +43,14 @@ $ tree -F -L 4 ~/mjpg-streamer/
             └── www/
 
 $ sudo chown -R root:root mjpg-streamer
-$ dpkg -b mjpg-streamer mjpg-streamer_1.0.0-1_armhf.deb
+$ dpkg -b mjpg-streamer mjpg-streamer_0.1-1_armhf.deb
 ```
 
 File: control
 
 ```yaml
 Package: mjpg-streamer
-Version: 1.0.0-1
+Version: 0.1-1
 Maintainer: noreply@easypi.info
 Homepage: https://github.com/jacksonliam/mjpg-streamer
 Architecture: armhf
