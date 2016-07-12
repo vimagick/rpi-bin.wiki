@@ -69,7 +69,7 @@ After=network.target
 ConditionPathExists=/dev/video0
 
 [Service]
-ExecStart=/usr/bin/mjpg_streamer -i "input_uvc.so" -o "output_http.so -w /usr/share/mjpg-streamer/www"
+ExecStart=/usr/bin/mjpg_streamer -i "input_uvc.so -d /dev/video0" -o "output_http.so -w /usr/share/mjpg-streamer/www"
 Restart=always
 
 [Install]
