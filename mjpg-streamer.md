@@ -1,0 +1,77 @@
+mjpg-streamer
+=============
+
+## Build
+
+```bash
+$ sudo apt install cmake libjpeg8-dev
+$ wget https://github.com/jacksonliam/mjpg-streamer/archive/master.zip
+$ unzip master.zip
+$ cd mjpg-streamer-master/mjpg-streamer-experimental
+$ cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr .
+$ make DESTDIR=~/mjpg-streamer install
+```
+
+## Package
+
+```bash
+$ mkdir -p ~/mjpg-streamer/{DEBIAN,lib/systemd/system}
+$ touch ~/mjpg-streamer/DEBIAN/control
+$ touch ~/mjpg-streamer/lib/systemd/system/mjpg-streamer.service
+$ tree -F -L 4 ~/mjpg-streamer/
+├── DEBIAN/
+│   └── control
+├── lib/
+│   └── systemd/
+│       └── system/
+│           └── mjpg-streamer.service
+└── usr/
+    ├── bin/
+    │   └── mjpg_streamer*
+    ├── lib/
+    │   └── mjpg-streamer/
+    │       ├── input_file.so
+    │       ├── input_http.so
+    │       ├── input_raspicam.so
+    │       ├── input_uvc.so
+    │       ├── output_file.so
+    │       ├── output_http.so
+    │       ├── output_rtsp.so
+    │       └── output_udp.so
+    └── share/
+        └── mjpg-streamer/
+            └── www/
+
+$ sudo chown -R root:root mjpg-streamer
+$ dpkg -b mjpg-streamer mjpg-streamer_1.0.0-1_armhf.deb
+```
+
+File: control
+
+```yaml
+Package: mjpg-streamer
+Version: 1.0.0-1
+Maintainer: noreply@easypi.info
+Homepage: https://github.com/jacksonliam/mjpg-streamer
+Architecture: armhf
+Priority: extra
+Section: utils
+Description: A command line application that copies JPEG frames
+  from one or more input plugins to multiple output plugins.
+```
+
+File: mjpg-streamer.service
+
+```ini
+[Unit]
+Description=mjpg-streamer daemon
+After=network.target
+ConditionPathExists=/dev/video0
+
+[Service]
+ExecStart=/usr/bin/mjpg_streamer -i "input_uvc.so" -o "output_http.so -w /usr/share/mjpg-streamer/www"
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+```
