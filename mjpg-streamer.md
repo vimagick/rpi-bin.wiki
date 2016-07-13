@@ -15,8 +15,9 @@ $ make DESTDIR=~/mjpg-streamer install
 ## Package
 
 ```bash
-$ mkdir -p ~/mjpg-streamer/{DEBIAN,lib/systemd/system}
+$ mkdir -p ~/mjpg-streamer/{DEBIAN,etc/default,lib/systemd/system}
 $ touch ~/mjpg-streamer/DEBIAN/control
+$ touch ~/mjpg-streamer/etc/default/mjpg-streamer
 $ touch ~/mjpg-streamer/lib/systemd/system/mjpg-streamer.service
 $ tree -F -L 4 ~/mjpg-streamer/
 ├── DEBIAN/
