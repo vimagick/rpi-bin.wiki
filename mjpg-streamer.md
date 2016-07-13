@@ -67,7 +67,7 @@ Description: A command line application that copies JPEG frames
 File: mjpg-streamer
 
 ```ini
-INPUT_OPTS="input_uvc.so -d /dev/video0"
+INPUT_OPTS="input_uvc.so -r 640x480 -d /dev/video0"
 OUTPUT_OPTS="output_http.so -p 8080 -w /usr/share/mjpg-streamer/www"
 ```
 
