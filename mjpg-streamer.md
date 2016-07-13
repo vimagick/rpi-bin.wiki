@@ -86,3 +86,23 @@ Restart=always
 [Install]
 WantedBy=multi-user.target
 ```
+
+## Camera module
+
+File: /boot/config.txt
+
+```bash
+gpu_mem=128
+start_file=start_x.elf
+fixup_file=fixup_x.dat
+# disable_camera_led=1
+```
+
+File: /etc/modules-load.d/raspberrypi.conf
+
+```bash
+snd-bcm2835
+bcm2835-v4l2
+```
+
+https://wiki.archlinux.org/index.php/Raspberry_Pi#Raspberry_Pi_camera_module
