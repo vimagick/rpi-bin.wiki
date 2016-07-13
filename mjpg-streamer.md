@@ -87,6 +87,19 @@ Restart=always
 WantedBy=multi-user.target
 ```
 
+## Install
+
+```
+$ dpkg -i mjpg-streamer_0.1-1_armhf.deb
+
+$ systemctl start mjpg-streamer
+$ systemctl status mjpg-streamer
+$ systemctl enable mjpg-streamer
+
+$ mjpg_streamer -i "input_uvc.so -h"
+$ mjpg_streamer -o "output_http.so -h"
+```
+
 ## Camera module
 
 File: /boot/config.txt
