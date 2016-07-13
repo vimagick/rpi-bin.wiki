@@ -57,6 +57,7 @@ Package: mjpg-streamer
 Version: 0.1-1
 Maintainer: noreply@easypi.info
 Homepage: https://github.com/jacksonliam/mjpg-streamer
+Depends: libjpeg62-turbo
 Architecture: armhf
 Priority: extra
 Section: utils
