@@ -21,6 +21,9 @@ $ touch ~/mjpg-streamer/lib/systemd/system/mjpg-streamer.service
 $ tree -F -L 4 ~/mjpg-streamer/
 ├── DEBIAN/
 │   └── control
+├── etc/
+│   └── default/
+│       └── mjpg-streamer
 ├── lib/
 │   └── systemd/
 │       └── system/
@@ -60,17 +63,23 @@ Description: A command line application that copies JPEG frames
   from one or more input plugins to multiple output plugins.
 ```
 
+File: mjpg-streamer
+
+```ini
+INPUT_OPTS="input_uvc.so -d /dev/video0"
+OUTPUT_OPTS="output_http.so -p 8080 -w /usr/share/mjpg-streamer/www"
+```
+
 File: mjpg-streamer.service
 
 ```ini
 [Unit]
 Description=mjpg-streamer daemon
 After=network.target
-ConditionPathExists=/dev/video0
 
 [Service]
-ExecStart=/usr/bin/mjpg_streamer -i "input_uvc.so -d /dev/video0" \
-                                 -o "output_http.so -w /usr/share/mjpg-streamer/www"
+EnvironmentFile=/etc/default/mjpg-streamer
+ExecStart=/usr/bin/mjpg_streamer -i ${INPUT_OPTS} -o ${OUTPUT_OPTS}
 Restart=always
 
 [Install]
