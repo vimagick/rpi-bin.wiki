@@ -1,0 +1,45 @@
+## /etc/systemd/system/ddns.timer
+
+```
+[Unit]
+Description=DDNS Timer
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=1h
+
+[Install]
+WantedBy=timers.target
+```
+
+## /etc/systemd/system/ddns.service
+
+```
+[Unit]
+Description=DDNS Daemon
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/ddns
+```
+
+## /usr/local/bin/ddns
+
+```
+#!/bin/bash
+#
+# update vultr dns record
+#
+
+export VULTR_API_KEY=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+VULTR_DNS_DOMAIN=easypi.info
+VULTR_DNS_RECORD=home
+VULTR_DNS_RECORD_ID=$(vultr dns record list -d $VULTR_DNS_DOMAIN | awk -v x=$VULTR_DNS_RECORD '$3==x{print $1}')
+VULTR_DNS_RECORD_DATA=$(curl -s ifconfig.co)
+
+vultr dns record update -d $VULTR_DNS_DOMAIN \
+                        -r $VULTR_DNS_RECORD_ID \
+                        -D $VULTR_DNS_RECORD_DATA
+```
