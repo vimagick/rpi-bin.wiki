@@ -1,3 +1,8 @@
+```
+$ wget https://github.com/JamesClonk/vultr/releases/download/v1.8/vultr_linux_arm.tar.gz
+$ tar xvzf vultr_linux_arm.tar.gz -C /usr/local/bin/ --strip 1 vultr_linux_arm/vultr
+```
+
 ## /etc/systemd/system/ddns.timer
 
 ```
