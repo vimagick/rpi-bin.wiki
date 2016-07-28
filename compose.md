@@ -2,11 +2,11 @@
 
 ```
 # AlarmPi
-pacman -S --needed --noconfirm base-devel python2
+pacman -S --needed --noconfirm base-devel python
 # Raspbian
-apt-get install -y python2.7-dev
+apt-get install -y python3-dev
 
-curl https://bootstrap.pypa.io/get-pip.py | python2
+curl https://bootstrap.pypa.io/get-pip.py | python3
 pip install virtualenvwrapper
 chmod 777 /usr/local/bin
 ```
@@ -21,7 +21,7 @@ chmod 777 /usr/local/bin
 
 (($(id -u) == 0)) && echo 'cannot run as root' && exit 1
 
-export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python2
+export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
 . /usr/bin/virtualenvwrapper.sh
 mktmpenv
 cdsitepackages
@@ -30,8 +30,6 @@ pip install docker-compose==1.8.0 pyinstaller==3.1.1
 pip download --no-binary :all: --no-deps pyinstaller==3.1.1
 tar xzf PyInstaller-*.tar.gz
 cd PyInstaller-*/bootloader
-sed -i '/-m32/s/^/#/' wscript
-export CFLAGS='-w'
 ./waf all --no-lsb
 cp -r ../PyInstaller/bootloader/Linux-32bit-arm/ ../../PyInstaller/bootloader/
  
@@ -45,7 +43,7 @@ cp docker-compose/dist/docker-compose /usr/local/bin/
 chmod +x /usr/local/bin/docker-compose
 ln -sf /usr/local/bin/{docker-compose,fig}
 fig --version
-#deactivate
+deactivate
 ```
 
 ## Raspbian
@@ -58,7 +56,7 @@ fig --version
 
 (($(id -u) == 0)) && echo 'cannot run as root' && exit 1
 
-export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python2
+export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
 . /usr/local/bin/virtualenvwrapper.sh
 mktmpenv
 cdsitepackages
@@ -67,8 +65,6 @@ pip install docker-compose==1.8.0 pyinstaller==3.1.1
 pip download --no-binary :all: --no-deps pyinstaller==3.1.1
 tar xzf PyInstaller-*.tar.gz
 cd PyInstaller-*/bootloader
-sed -i '/-m32/s/^/#/' wscript
-export CFLAGS='-w'
 ./waf all --no-lsb
 cp -r ../PyInstaller/bootloader/Linux-32bit-arm/ ../../PyInstaller/bootloader/
  
@@ -88,9 +84,9 @@ fig --version
 ```bash
 #!/bin/bash
 
-curl https://bootstrap.pypa.io/get-pip.py | python
+curl https://bootstrap.pypa.io/get-pip.py | python3
 pip install virtualenvwrapper
-apt install -y build-essential python-dev
+apt install -y build-essential python3-dev
 chmod 777 /usr/local/bin/
 su -l pi
 bash -x /tmp/build-docker-compose.sh
