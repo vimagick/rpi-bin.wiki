@@ -26,8 +26,8 @@ export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python2
 mktmpenv
 cdsitepackages
  
-pip install docker-compose==1.8.0 pyinstaller==3.0
-pip download --no-binary :all: --no-deps pyinstaller==3.0
+pip install docker-compose==1.8.0 pyinstaller==3.2
+pip download --no-binary :all: --no-deps pyinstaller==3.2
 tar xzf PyInstaller-*.tar.gz
 cd PyInstaller-*/bootloader
 sed -i '/-m32/s/^/#/' wscript
@@ -63,8 +63,8 @@ export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python2
 mktmpenv
 cdsitepackages
  
-pip install docker-compose==1.8.0 pyinstaller==3.0
-pip download --no-binary :all: --no-deps pyinstaller==3.0
+pip install docker-compose==1.8.0 pyinstaller==3.2
+pip download --no-binary :all: --no-deps pyinstaller==3.2
 tar xzf PyInstaller-*.tar.gz
 cd PyInstaller-*/bootloader
 sed -i '/-m32/s/^/#/' wscript
