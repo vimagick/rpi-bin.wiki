@@ -26,7 +26,7 @@ export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python2
 mktmpenv
 cdsitepackages
  
-pip install docker-compose==1.7.1 pyinstaller==3.0
+pip install docker-compose==1.8.0 pyinstaller==3.0
 pip download --no-binary :all: --no-deps pyinstaller==3.0
 tar xzf PyInstaller-*.tar.gz
 cd PyInstaller-*/bootloader
@@ -37,8 +37,8 @@ cp -r ../PyInstaller/bootloader/Linux-32bit-arm/ ../../PyInstaller/bootloader/
  
 cdsitepackages
 mkdir bin
-curl -sSL https://github.com/docker/compose/raw/1.7.1/docker-compose.spec > docker-compose.spec
-curl -sSL https://github.com/docker/compose/raw/1.7.1/bin/docker-compose > bin/docker-compose
+curl -sSL https://github.com/docker/compose/raw/1.8.0/docker-compose.spec > docker-compose.spec
+curl -sSL https://github.com/docker/compose/raw/1.8.0/bin/docker-compose > bin/docker-compose
  
 pyinstaller docker-compose.spec
 cp docker-compose/dist/docker-compose /usr/local/bin/
@@ -63,7 +63,7 @@ export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python2
 mktmpenv
 cdsitepackages
  
-pip install docker-compose==1.7.1 pyinstaller==3.0
+pip install docker-compose==1.8.0 pyinstaller==3.0
 pip download --no-binary :all: --no-deps pyinstaller==3.0
 tar xzf PyInstaller-*.tar.gz
 cd PyInstaller-*/bootloader
@@ -74,8 +74,8 @@ cp -r ../PyInstaller/bootloader/Linux-32bit-arm/ ../../PyInstaller/bootloader/
  
 cdsitepackages
 mkdir bin
-curl -sSL https://github.com/docker/compose/raw/1.7.1/docker-compose.spec > docker-compose.spec
-curl -sSL https://github.com/docker/compose/raw/1.7.1/bin/docker-compose > bin/docker-compose
+curl -sSL https://github.com/docker/compose/raw/1.8.0/docker-compose.spec > docker-compose.spec
+curl -sSL https://github.com/docker/compose/raw/1.8.0/bin/docker-compose > bin/docker-compose
 
 pyinstaller docker-compose.spec
 cp dist/docker-compose /usr/local/bin/
@@ -114,10 +114,10 @@ docker-compose/
     └── bin/
         └── docker-compose*
 
-$ dpkg -b docker-compose docker-compose_1.7.1-1_armhf.deb
-dpkg-deb: building package 'docker-compose' in 'docker-compose_1.7.1-1_armhf.deb'.
+$ dpkg -b docker-compose docker-compose_1.8.0-1_armhf.deb
+dpkg-deb: building package 'docker-compose' in 'docker-compose_1.8.0-1_armhf.deb'.
 
-$ dpkg -i docker-compose_1.7.1-1_armhf.deb
+$ dpkg -i docker-compose_1.8.0-1_armhf.deb
 
 $ fig --version
 ```
@@ -126,7 +126,7 @@ file: control
 
 ```yaml
 Package: docker-compose
-Version: 1.7.1-1
+Version: 1.8.0-1
 Maintainer: noreply@easypi.info
 Homepage: https://github.com/docker/compose
 Architecture: armhf
