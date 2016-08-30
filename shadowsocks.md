@@ -1,3 +1,10 @@
+## Binary
+
+- OpenWrt: https://dl.bintray.com/aa65535/opkg/
+- Debian: https://github.com/EasyPi/docker-shadowsocks-libev/releases
+
+## Build
+
 ```
 sudo apt-get install -y build-essential \
                         autoconf \
