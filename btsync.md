@@ -48,4 +48,4 @@ File: /etc/btsync/config.json
 ```
 
 [1]: https://www.getsync.com/
-[2]: https://download-cdn.getsync.com/2.3.7/PiWD/bittorrent-sync-pi-server_2.3.7_armhf.deb
+[2]: https://download-cdn.getsync.com/2.3.8/PiWD/bittorrent-sync-pi-server_2.3.8_armhf.deb
