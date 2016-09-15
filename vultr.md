@@ -1,5 +1,5 @@
-```
-$ wget https://github.com/JamesClonk/vultr/releases/download/v1.8/vultr_linux_arm.tar.gz
+```bash
+$ wget https://github.com/JamesClonk/vultr/releases/download/v1.9/vultr_linux_arm.tar.gz
 $ tar xvzf vultr_linux_arm.tar.gz -C /usr/local/bin/ --strip 1 vultr_linux_arm/vultr
 $ strip /usr/local/bin/vultr
 
@@ -10,7 +10,7 @@ $ systemctl list-timers
 
 ## /etc/systemd/system/ddns.timer
 
-```
+```ini
 [Unit]
 Description=DDNS Timer
 
@@ -24,7 +24,7 @@ WantedBy=timers.target
 
 ## /etc/systemd/system/ddns.service
 
-```
+```ini
 [Unit]
 Description=DDNS Daemon
 After=network.target
@@ -36,7 +36,7 @@ ExecStart=/usr/local/bin/ddns
 
 ## /usr/local/bin/ddns
 
-```
+```bash
 #!/bin/sh
 #
 # update vultr dns record
