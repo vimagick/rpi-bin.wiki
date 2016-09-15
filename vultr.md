@@ -37,9 +37,13 @@ ExecStart=/usr/local/bin/ddns
 ## /usr/local/bin/ddns
 
 ```
-#!/bin/bash
+#!/bin/sh
 #
 # update vultr dns record
+#
+# OPENWRT:
+# - opkg install ca-certificates curl
+# - wget /etc/ssl/certs/ca-certificates.crt
 #
 
 export VULTR_API_KEY=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
