@@ -74,7 +74,7 @@ curl -sSL https://github.com/docker/compose/raw/1.8.0/docker-compose.spec > dock
 curl -sSL https://github.com/docker/compose/raw/1.8.0/bin/docker-compose > bin/docker-compose
 
 pyinstaller docker-compose.spec
-cp dist/docker-compose /usr/local/bin/
+cp docker-compose/dist/docker-compose /usr/local/bin/
 chmod +x /usr/local/bin/docker-compose
 ln -sf /usr/local/bin/{docker-compose,fig}
 fig --version
