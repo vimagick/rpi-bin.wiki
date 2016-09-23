@@ -1,11 +1,11 @@
 <https://www.archlinux.org/packages/community/x86_64/netdata/>
 
 ```
-$ sudo apt-get install zlib1g-dev uuid-dev libmnl-dev gcc make git autoconf autogen automake pkg-config
+$ sudo apt-get install -y zlib1g-dev uuid-dev libmnl-dev gcc make git autoconf autogen automake pkg-config
 
-$ wget https://github.com/firehol/netdata/releases/download/v1.2.0/netdata-1.2.0.tar.gz
-$ tar xzf netdata-1.2.0.tar.gz
-$ cd netdata-1.2.0
+$ wget https://github.com/firehol/netdata/releases/download/v1.3.0/netdata-1.3.0.tar.gz
+$ tar xzf netdata-1.3.0.tar.gz
+$ cd netdata-1.3.0
 
 $ mkdir -p ~/netdata/{DEBIAN,lib/systemd/system}/
 
@@ -48,14 +48,14 @@ netdata
     └── log/
 
 $ sudo chown -R root:root netdata
-$ dpkg -b netdata netdata_1.2.0-1_armhf.deb
+$ dpkg -b netdata netdata_1.3.0-1_armhf.deb
 ```
 
 File: control
 
 ```
 Package: netdata
-Version: 1.2.0-1
+Version: 1.3.0-1
 Maintainer: noreply@easypi.info
 Homepage: http://my-netdata.io
 Architecture: armhf
