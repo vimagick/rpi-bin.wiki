@@ -14,4 +14,9 @@ $ ls ../netdata_*.deb
 $ cd ..
 
 $ sudo dpkg -i netdata_1.3.0_armhf.deb
+$ sudo chown netdata:netdata /var/lib/netdata/registry/
+$ sudo systemctl restart netdata
+
+$ curl http://127.0.0.1:19999/netdata.conf | sudo tee /etc/netdata/netdata.conf
+$ sudo systemctl restart netdata
 ```
