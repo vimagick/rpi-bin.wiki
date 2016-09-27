@@ -5,7 +5,9 @@
 pacman -S --needed --noconfirm base-devel python
 # Raspbian
 apt-get install -y python3-dev
+```
 
+```
 curl https://bootstrap.pypa.io/get-pip.py | python3
 pip install virtualenvwrapper
 chmod 777 /usr/local/bin
