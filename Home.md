@@ -9,6 +9,7 @@
 - [x] etcdctl
 - [x] flannel
 - [x] grafana
+- [x] hans
 - [x] hugo
 - [x] lantern
 - [x] proxychains
