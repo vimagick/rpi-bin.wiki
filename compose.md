@@ -28,9 +28,9 @@ export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
 mktmpenv
 cdsitepackages
 
-pip install docker-compose==1.11.2 pyinstaller==3.1.1
-pip download --no-binary :all: --no-deps pyinstaller==3.1.1
-tar xzf PyInstaller-*.tar.gz
+pip install docker-compose==1.11.2 pyinstaller==3.2.1
+pip download --no-binary :all: --no-deps pyinstaller==3.2.1
+tar xjf PyInstaller-*.tar.bz2
 cd PyInstaller-*/bootloader
 ./waf all --no-lsb
 cp -r ../PyInstaller/bootloader/Linux-32bit-arm/ ../../PyInstaller/bootloader/
@@ -63,9 +63,9 @@ export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
 mktmpenv
 cdsitepackages
  
-pip install docker-compose==1.11.2 pyinstaller==3.1.1
-pip download --no-binary :all: --no-deps pyinstaller==3.1.1
-tar xzf PyInstaller-*.tar.gz
+pip install docker-compose==1.11.2 pyinstaller==3.2.1
+pip download --no-binary :all: --no-deps pyinstaller==3.2.1
+tar xjf PyInstaller-*.tar.bz2
 cd PyInstaller-*/bootloader
 ./waf all --no-lsb
 cp -r ../PyInstaller/bootloader/Linux-32bit-arm/ ../../PyInstaller/bootloader/
