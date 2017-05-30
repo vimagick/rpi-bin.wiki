@@ -74,6 +74,8 @@ ExecStartPre=/bin/mkdir -p ${TARGET}
 ExecStart=/usr/local/bin/ossfs ${BUCKET} ${TARGET} -o url=${ENDPOINT} $EXTRA_OPTS
 ExecStop=/bin/fusermount -u ${TARGET}
 RemainAfterExit=yes
+Restart=on-failure
+RestartSec=5
 
 [Install]
 WantedBy=multi-user.target
