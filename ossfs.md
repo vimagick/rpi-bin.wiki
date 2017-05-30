@@ -1,14 +1,42 @@
-# Build
+## Build
 
 ```bash
 $ git clone https://github.com/aliyun/ossfs.git
 $ cd ossfs
 $ ./autogen.sh
-$ ./configure
+$ ./configure --prefix=/usr
 $ make install DESTDIR=/tmp/ossfs_install
 ```
 
-# Package
+## Config
+
+```
+$ cd /tmp/ossfs_install
+$ mkdir -p etc/default lib/systemd/system/
+$ vi etc/default/ossfs
+$ vi etc/passwd-ossfs
+$ chmod 600 etc/passwd-ossfs
+$ vi lib/systemd/system/ossfs.service
+$ tree /tmp/ossfs_install
+/tmp/ossfs_install
+├── etc
+│   ├── default
+│   │   └── ossfs
+│   └── passwd-ossfs
+├── lib
+│   └── systemd
+│       └── system
+│           └── ossfs.service
+└── usr
+    ├── bin
+    │   └── ossfs
+    └── share
+        └── man
+            └── man1
+                └── ossfs.1
+```
+
+## Package
 
 ```bash
 $ apt-get install ruby ruby-dev rubygems build-essential
@@ -16,27 +44,25 @@ $ gem install --no-ri --no-rdoc fpm
 $ fpm -s dir -t deb -n ossfs -v 1.80.1 -a armhf -C /tmp/ossfs_install -p ossfs_VERSION-1_ARCH.deb -d "fuse >= 2.8.4" -d "libcurl3-gnutls >= 7.0" -d "libxml2 >= 2.6" -d "libssl1.0.0 >= 1.0.1"
 ```
 
-## Passwd
-
-```
-# /etc/passwd-ossfs
-Bucket_Name:Access_Key_ID:Access_Key_Secret
-```
-
-## Default
+## /etc/default/ossfs
 
 ```ini
-# /etc/default/ossfs
 ENDPOINT=https://oss-cn-shanghai.aliyuncs.com
-BUCKET=webcam
+BUCKET=your_bucket_name
 TARGET=/mnt/oss
 EXTRA_OPTS="-o allow_other"
 ```
 
-## Systemd
+
+## /etc/passwd-ossfs
+
+```
+Bucket_Name:Access_Key_ID:Access_Key_Secret
+```
+
+## /etc/systemd/system/ossfs.service
 
 ```ini
-# /etc/systemd/system/ossfs.service
 [Unit]
 Description=Mount Aliyun OSS Bucket
 After=network.target
