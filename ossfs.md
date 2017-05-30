@@ -60,7 +60,7 @@ EXTRA_OPTS="-o allow_other"
 Bucket_Name:Access_Key_ID:Access_Key_Secret
 ```
 
-## /etc/systemd/system/ossfs.service
+## /lib/systemd/system/ossfs.service
 
 ```ini
 [Unit]
@@ -68,12 +68,12 @@ Description=Mount Aliyun OSS Bucket
 After=network.target
 
 [Service]
-Type=oneshot
 EnvironmentFile=/etc/default/ossfs
 ExecStartPre=/bin/mkdir -p ${TARGET}
-ExecStart=/usr/local/bin/ossfs ${BUCKET} ${TARGET} -o url=${ENDPOINT} $EXTRA_OPTS
+ExecStart=/usr/bin/ossfs -f ${BUCKET} ${TARGET} -o url=${ENDPOINT} $EXTRA_OPTS
 ExecStop=/bin/fusermount -u ${TARGET}
-RemainAfterExit=yes
+Restart=on-failure
+RestartSec=5
 
 [Install]
 WantedBy=multi-user.target
