@@ -53,6 +53,8 @@ TARGET=/mnt/oss
 EXTRA_OPTS="-o allow_other"
 ```
 
+> More options can be added:
+>> For example: `EXTRA_OPTS="-o allow_other -o mp_umask=022 -o uid=1000 -o gid=1000"`
 
 ## /etc/passwd-ossfs
 
