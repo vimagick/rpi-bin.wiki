@@ -1,5 +1,4 @@
-```
-cd /tmp
+```bash
 wget https://github.com/kelseyhightower/confd/archive/v0.13.0.tar.gz
 tar xzf v0.13.0.tar.gz
 mkdir -p $GOPATH/src/github.com/kelseyhightower
