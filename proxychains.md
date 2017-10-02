@@ -3,15 +3,15 @@ mkdir -p ~/proxychains-ng/{DEBIAN,etc,usr/{bin,lib}}
 apt show proxychains > ~/proxychains-ng/DEBIAN/control
 vim ~/proxychains-ng/DEBIAN/control
 
-wget https://github.com/rofl0r/proxychains-ng/releases/download/v4.11/proxychains-ng-4.11.tar.bz2
-tar xjf proxychains-ng-4.11.tar.bz2
-cd proxychains-ng-4.11
+wget https://github.com/rofl0r/proxychains-ng/releases/download/v4.12/proxychains-ng-4.12.tar.xz
+tar xJf proxychains-ng-4.12.tar.xz
+cd proxychains-ng-4.12
 ./configure --prefix=/usr
 make install DESTDIR=~/proxychains-ng
 cp src/proxychains.conf ~/proxychains-ng/etc/
 
-dpkg -b ~/proxychains-ng proxychains-ng_4.11-1_armhf.deb
-sudo dpkg -i proxychains-ng_4.11-1_armhf.deb
+dpkg -b ~/proxychains-ng proxychains-ng_4.12-1_armhf.deb
+sudo dpkg -i proxychains-ng_4.12-1_armhf.deb
 
 sudo vim /etc/proxychains.conf
 proxychains4 curl https://www.youtube.com/
@@ -36,7 +36,7 @@ File: control
 
 ```
 Package: proxychains-ng
-Version: 4.11-1
+Version: 4.12-1
 Maintainer: EasyPi Software Foundation
 Homepage: https://github.com/rofl0r/proxychains-ng/
 Architecture: armhf
