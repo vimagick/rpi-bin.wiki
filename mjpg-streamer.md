@@ -47,7 +47,7 @@ $ tree -F -L 4 ~/mjpg-streamer/
             └── www/
 
 $ sudo chown -R root:root mjpg-streamer
-$ dpkg -b mjpg-streamer mjpg-streamer_0.1-1_armhf.deb
+$ dpkg -b mjpg-streamer mjpg-streamer_2.0-1_armhf.deb
 ```
 
 File: control
