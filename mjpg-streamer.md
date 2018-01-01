@@ -54,8 +54,8 @@ File: control
 
 ```yaml
 Package: mjpg-streamer
-Version: 0.1-1
-Maintainer: noreply@easypi.info
+Version: 2.0-1
+Maintainer: noreply@easypi.pro
 Homepage: https://github.com/jacksonliam/mjpg-streamer
 Depends: libjpeg8
 Architecture: armhf
