@@ -47,14 +47,14 @@ $ tree -F -L 4 ~/mjpg-streamer/
             └── www/
 
 $ sudo chown -R root:root mjpg-streamer
-$ dpkg -b mjpg-streamer mjpg-streamer_2.0-2_armhf.deb
+$ dpkg -b mjpg-streamer mjpg-streamer_2.0_armhf.deb
 ```
 
 File: control
 
 ```yaml
 Package: mjpg-streamer
-Version: 2.0-2
+Version: 2.0
 Maintainer: noreply@easypi.pro
 Homepage: https://github.com/jacksonliam/mjpg-streamer
 Depends: libjpeg8
@@ -91,7 +91,7 @@ WantedBy=multi-user.target
 ## Install
 
 ```
-$ dpkg -i mjpg-streamer_2.0-2_armhf.deb
+$ dpkg -i mjpg-streamer_2.0_armhf.deb
 
 $ systemctl start mjpg-streamer
 $ systemctl status mjpg-streamer
