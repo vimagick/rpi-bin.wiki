@@ -15,6 +15,7 @@ docker run --rm -v $PWD/code:/usr/src/evsieve -w /usr/src/evsieve rust:slim-book
 if (($? == 0)); then
   echo "BUILD SUCCESSFUL"
   cp ./code/target/release/evsieve .
+  strip evsieve
   ./evsieve --version
 else
   echo "BUILD FAILED"
