@@ -7,6 +7,7 @@
 - [x] docker
 - [x] etcd
 - [x] etcdctl
+- [x] evsieve
 - [x] flannel
 - [x] grafana
 - [x] hans
