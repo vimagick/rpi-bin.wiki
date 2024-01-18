@@ -57,4 +57,7 @@ tc filter add dev eth0 parent 1:0 protocol all prio 1 handle 1:0:1 u32 ht 1:0:0 
 tc filter add dev eth0 parent 1:0 protocol all prio 1 u32 match u32 0x0 0x0 at 0 classid 1:2
 ```
 
-See: https://www.linuxquestions.org/questions/linux-software-2/problem-installing-tcng-870038/
+Doc:
+
+- https://www.linuxquestions.org/questions/linux-software-2/problem-installing-tcng-870038/
+- http://linux-ip.net/gl/tcng/node10.html
