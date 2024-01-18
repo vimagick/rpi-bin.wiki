@@ -7,7 +7,7 @@ cd tcng
 ./configure --no-tcsim --c99 -d /usr/local -y /usr/bin/yacc -l
 make
 sudo make install
-tcc --version
+tcc -V
 ```
 
 ## test.tc
