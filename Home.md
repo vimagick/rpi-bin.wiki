@@ -1,5 +1,6 @@
 ## Welcome to the rpi-bin wiki!
 
+- [x] blescan
 - [x] compose
 - [x] confd
 - [x] dnscrypt
