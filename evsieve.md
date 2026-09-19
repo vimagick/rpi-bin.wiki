@@ -1,3 +1,7 @@
+[![GitHub release](https://img.shields.io/github/release/KarsMulder/evsieve.svg?label=evsieve&style=for-the-badge&logo=github)](https://github.com/KarsMulder/evsieve/releases)
+
+[![Build status](https://img.shields.io/github/actions/workflow/status/vimagick/rpi-bin/build-evsieve.yaml?label=build&style=for-the-badge&logo=github)](https://github.com/vimagick/rpi-bin/actions/workflows/build-evsieve.yaml)
+
 ```bash
 #!/bin/bash
 
