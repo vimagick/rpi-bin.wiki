@@ -1,4 +1,6 @@
-https://github.com/mikemoraned/blescan
+[![GitHub release](https://img.shields.io/github/tag/mikemoraned/blescan.svg?label=blescan&style=for-the-badge&logo=github)](https://github.com/mikemoraned/blescan/releases)
+
+[![Build status](https://img.shields.io/github/actions/workflow/status/vimagick/rpi-bin/build-blescan.yaml?label=build&style=for-the-badge&logo=github)](https://github.com/vimagick/rpi-bin/actions/workflows/build-blescan.yaml)
 
 ```bash
 $ wget https://github.com/mikemoraned/blescan/archive/refs/heads/main.zip
