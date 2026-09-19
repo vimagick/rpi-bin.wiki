@@ -11,6 +11,6 @@ $ docker run --rm -v $PWD:/opt -it rust:slim-bookworm bash
 >>> apt install -y cmake libdbus-1-dev pkg-config
 >>> cargo build --locked --release
 >>> ./target/release/blescan --version
-blescan 0.4.0
+blescan-tui 0.6.0
 >>> exit
 ```
