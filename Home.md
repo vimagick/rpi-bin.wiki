@@ -1,6 +1,6 @@
 ## Welcome to the rpi-bin wiki!
 
-- [x] [blescan](../blescan)
+- [x] [blescan](blescan)
 - [ ] compose
 - [ ] confd
 - [ ] dnscrypt
@@ -8,13 +8,13 @@
 - [ ] docker
 - [ ] etcd
 - [ ] etcdctl
-- [x] [evsieve](../evsieve)
+- [x] [evsieve](evsieve)
 - [ ] flannel
 - [ ] grafana
-- [x] [hans](../hans)
+- [x] [hans](hans)
 - [ ] hugo
 - [ ] lantern
 - [ ] proxychains
 - [ ] shadowsocks
 - [ ] swarm
-- [x] [webhook](../webhook)
+- [x] [webhook](webhook)
