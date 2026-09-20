@@ -1,5 +1,8 @@
 ## Welcome to the rpi-bin wiki!
 
+> [!Tip]
+> Artifacts uploaded on successful build (please scroll page to the bottom)
+
 - [x] [blescan](blescan)
 - [ ] compose
 - [ ] confd
