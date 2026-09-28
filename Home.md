@@ -19,6 +19,7 @@
 - [x] [hans](hans)
 - [ ] hugo
 - [ ] lantern
+- [x] [netflow2ng](netflow2ng)
 - [x] [outline-ss-server](outline-ss-server)
 - [ ] proxychains
 - [ ] shadowsocks
