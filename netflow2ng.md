@@ -1,3 +1,8 @@
+[![GitHub release](https://img.shields.io/github/tag/synfinatic/netflow2ng.svg?label=netflow2ng&style=for-the-badge&logo=github)](https://github.com/synfinatic/netflow2ng/releases)
+
+[![Build status](https://img.shields.io/github/actions/workflow/status/vimagick/rpi-bin/build-netflow2ng.yaml?label=build&style=for-the-badge&logo=github)](https://github.com/vimagick/rpi-bin/actions/workflows/build-netflow2ng.yaml)
+
+
 ```bash
 sudo apt install -y protoc-gen-go libzmq3-dev
 export CGO_ENABLED=1
