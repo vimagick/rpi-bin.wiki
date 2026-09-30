@@ -1,4 +1,7 @@
-```
+[![GitHub Release][1]][2]
+
+
+```bash
 mkdir -p ~/proxychains-ng/{DEBIAN,etc,usr/{bin,lib}}
 apt show proxychains > ~/proxychains-ng/DEBIAN/control
 vim ~/proxychains-ng/DEBIAN/control
@@ -60,3 +63,6 @@ File: postrm
 
 ldconfig
 ```
+
+[1]: https://img.shields.io/github/v/release/rofl0r/proxychains-ng?style=for-the-badge&logo=github&label=proxychains-ng
+[2]: https://github.com/rofl0r/proxychains-ng
