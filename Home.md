@@ -9,6 +9,7 @@
 - [x] [evsieve](evsieve)
 - [x] [hans](hans)
 - [x] [netflow2ng](netflow2ng)
+- [x] [openwrt-vdi](openwrt-vdi)
 - [x] [outline-ss-server](outline-ss-server)
 - [x] [remco](remco)
 - [x] [skopeo](skopeo)
