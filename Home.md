@@ -13,6 +13,7 @@
 - [x] [outline-ss-server](outline-ss-server)
 - [x] [remco](remco)
 - [x] [skopeo](skopeo)
+- [x] [socat](socat)
 - [x] [webhook](webhook)
 
 > [!Note]
